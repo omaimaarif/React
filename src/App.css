@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+section {
+  padding: 60px 20px;
+  margin-top: 60px; /* عشان الهيدر ما يغطي */
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 15px 0;
+}

@@ -1,0 +1,32 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  transition: top 0.3s;
+  z-index: 1000;
+}
+
+.header.hide {
+  top: -80px;
+}
+.header.show {
+  top: 0;
+}
+
+.nav-links button,
+.social-links a {
+  margin-right: 10px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.social-links a {
+  text-decoration: none;
+}
